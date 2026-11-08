@@ -4,6 +4,7 @@ Code, data and results for the paper *Signed but Steerable: Measuring and Closin
 in Offline Retrieval-Augmented Generation* (G. Feretzakis, A. Papaspyridis, securagen.ai).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23945569.svg)](https://doi.org/10.5281/zenodo.23945569)
+[![Dataset on HF](https://huggingface.co/datasets/huggingface/badges/resolve/main/dataset-on-hf-sm.svg)](https://huggingface.co/datasets/securagenai/signed-but-steerable)
 
 Archived on Zenodo: [10.5281/zenodo.23945569](https://doi.org/10.5281/zenodo.23945569) (all versions; release v1.0.2,
 cited in the paper: [10.5281/zenodo.23948839](https://doi.org/10.5281/zenodo.23948839)). Release v1.0.3 changes only the
@@ -12,6 +13,10 @@ and results are identical to v1.0.2.
 
 Paper: [arXiv:2611.06498](https://arxiv.org/abs/2611.06498) (doi:
 [10.48550/arXiv.2611.06498](https://doi.org/10.48550/arXiv.2611.06498)).
+
+Data on Hugging Face: [securagenai/signed-but-steerable](https://huggingface.co/datasets/securagenai/signed-but-steerable)
+(the data and per-query results of release v1.0.3, byte-identical; the answers generated with Qwen2.5-3B-Instruct and
+`data/prior/` are available here and on Zenodo only).
 
 ## What is here
 - `ragtrust/` shared library, including `codeverify.py`, the reference code-level verifier used for every
