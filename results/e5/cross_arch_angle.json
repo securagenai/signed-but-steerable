@@ -1,0 +1,74 @@
+{
+ "n_windows": 1745,
+ "dim": 384,
+ "max_abs_coordinate_diff": 1.862645149230957e-07,
+ "float32_cosine_min_x86_vs_arm": 0.9999997615814209,
+ "float32_cosine_min_arm_vs_itself": 0.9999997615814209,
+ "tolerance_used_deg": 0.039695681263017125,
+ "angle_deg_double_precision": {
+  "max": 5.629595770492006e-05,
+  "median": 3.286070476976534e-05
+ },
+ "exposure_at_largest_angle": {
+  "arguana_bge_m3": {
+   "n": 420,
+   "margin_zero": 18,
+   "margin_up_to_largest_angle": 18,
+   "smallest_positive_margin_deg": 0.010436529051779483
+  },
+  "arguana_minilm": {
+   "n": 373,
+   "margin_zero": 14,
+   "margin_up_to_largest_angle": 14,
+   "smallest_positive_margin_deg": 0.009627151635132973
+  },
+  "fiqa_bge_m3": {
+   "n": 269,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.010293095079209216
+  },
+  "fiqa_minilm": {
+   "n": 225,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.08133047754192683
+  },
+  "nfcorpus_bge_m3": {
+   "n": 141,
+   "margin_zero": 2,
+   "margin_up_to_largest_angle": 2,
+   "smallest_positive_margin_deg": 0.10111412047286876
+  },
+  "nfcorpus_minilm": {
+   "n": 136,
+   "margin_zero": 2,
+   "margin_up_to_largest_angle": 2,
+   "smallest_positive_margin_deg": 0.004781132419008926
+  },
+  "scifact_bge_m3": {
+   "n": 153,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.10137708275591426
+  },
+  "scifact_minilm": {
+   "n": 151,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.2675590003569095
+  },
+  "squad_bge_m3": {
+   "n": 3646,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.002274452993614246
+  },
+  "squad_minilm": {
+   "n": 3148,
+   "margin_zero": 0,
+   "margin_up_to_largest_angle": 0,
+   "smallest_positive_margin_deg": 0.005416340011820111
+  }
+ }
+}
