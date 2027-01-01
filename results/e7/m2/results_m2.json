@@ -1,0 +1,224 @@
+{
+ "machine": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+ "chip": "arm",
+ "torch": "2.15.0",
+ "devices": [
+  "cpu",
+  "mps"
+ ],
+ "n_docs": 57638,
+ "models": {
+  "minilm": {
+   "hf": "sentence-transformers/all-MiniLM-L6-v2",
+   "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+   "n_vectors": 57638,
+   "determinism": {
+    "cpu": {
+     "repeat_batch32": {
+      "bit_identical": true,
+      "max_abs_diff": 0.0
+     },
+     "batch1_vs_batch32": {
+      "bit_identical": false,
+      "max_abs_diff": 1.4156103134155273e-07
+     }
+    },
+    "mps": {
+     "repeat_batch32": {
+      "bit_identical": true,
+      "max_abs_diff": 0.0
+     },
+     "batch1_vs_batch32": {
+      "bit_identical": false,
+      "max_abs_diff": 4.470348358154297e-08
+     }
+    }
+   },
+   "vectors": {
+    "cpu": {
+     "seconds": 276.6859722137451
+    },
+    "mps": {
+     "seconds": 105.89218783378601
+    }
+   },
+   "float_max_abs_diff_mps_vs_cpu": 3.6135315895080566e-07,
+   "code_verification_mps_vs_cpu": {
+    "SQ8": {
+     "identical": [
+      0.9915333634060862,
+      0.9907519118074496,
+      0.9922492999151101
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ]
+    },
+    "SQ4": {
+     "identical": [
+      0.9995662583712135,
+      0.9993597547035912,
+      0.9997061762674085
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ]
+    },
+    "PQ": {
+     "identical": [
+      0.9999306013393942,
+      0.9998215564492342,
+      0.9999730118958846
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ]
+    },
+    "binary": {
+     "identical": [
+      0.9999132516742427,
+      0.9997969255778061,
+      0.9999629457494976
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.9999333564163797,
+      1.0
+     ]
+    }
+   }
+  },
+  "bge_m3": {
+   "hf": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "n_vectors": 5000,
+   "determinism": {
+    "cpu": {
+     "repeat_batch32": {
+      "bit_identical": true,
+      "max_abs_diff": 0.0
+     },
+     "batch1_vs_batch32": {
+      "bit_identical": false,
+      "max_abs_diff": 3.557652235031128e-07
+     }
+    },
+    "mps": {
+     "repeat_batch32": {
+      "bit_identical": true,
+      "max_abs_diff": 0.0
+     },
+     "batch1_vs_batch32": {
+      "bit_identical": false,
+      "max_abs_diff": 1.5273690223693848e-07
+     }
+    }
+   },
+   "vectors": {
+    "cpu": {
+     "seconds": 965.6814699172974
+    },
+    "mps": {
+     "seconds": 461.5958800315857
+    }
+   },
+   "float_max_abs_diff_mps_vs_cpu": 5.595386028289795e-06,
+   "code_verification_mps_vs_cpu": {
+    "SQ8": {
+     "identical": [
+      0.9124,
+      0.9042437717485977,
+      0.9199230276771376
+     ],
+     "guard_eps1e-06": [
+      0.9996,
+      0.9985426134854988,
+      0.9998902987189081
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ]
+    },
+    "SQ4": {
+     "identical": [
+      0.994,
+      0.9914476466151537,
+      0.9957938638511733
+     ],
+     "guard_eps1e-06": [
+      0.9998,
+      0.9988679109066734,
+      0.9999646942169504
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ]
+    },
+    "PQ": {
+     "identical": [
+      0.9994,
+      0.9982372939377985,
+      0.999795925347391
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ]
+    },
+    "binary": {
+     "identical": [
+      0.9994,
+      0.9982372939377985,
+      0.999795925347391
+     ],
+     "guard_eps1e-06": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ],
+     "guard_eps1e-05": [
+      1.0,
+      0.999232298042841,
+      0.9999999999999998
+     ]
+    }
+   }
+  }
+ }
+}
