@@ -1,0 +1,1153 @@
+{
+ "verifier": "codeverify.py (verifier-side ambiguity, neighbour-only acceptance, canonicalisation)",
+ "models": {
+  "minilm": {
+   "mps_to_cpu": {
+    "n": 57638,
+    "float_max_abs_diff": 3.6135315895080566e-07,
+    "schemes": {
+     "SQ8": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9912037197682084,
+         0.9904080092657751,
+         0.9919339591182957
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.9998091536833339,
+         0.9996582616628783,
+         0.9998934275575341
+        ],
+        "vectors_with_exceptions": 0.008605433915125438,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002733430708328996
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008796280231791527,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0029880731895624416
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008796280231791527,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0038594872306464485
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008796280231791527,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.006356438388447436
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008796280231791527,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.015103064240026835
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008796280231791527,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.040121416932694866
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 3e-07
+     },
+     "SQ4": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9995315590409105,
+         0.9993185124596335,
+         0.9996780244757357
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.00261148605665244
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002626847739338631
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002678851553373353
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002826956247036099
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.003337777377771609
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.00046844095908948956,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.004818869495818731
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     },
+     "PQ": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.999965300669697,
+         0.9998734782401827,
+         0.9999904841405666
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 3.4699330302925156e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 3.506078166024729e-05
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 3.4699330302925156e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.00040410261748614917
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 3.4699330302925156e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.004119461119400395
+       },
+       "0.0001": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 3.4699330302925156e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.04107460934337301
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     },
+     "binary": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9999132516742427,
+         0.9997969255778061,
+         0.9999629457494976
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007813765079750628
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007816972960546861
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007827816501266526
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007860166397746856
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007969143981979482
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.008276287272863968
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     }
+    }
+   },
+   "cpu_to_mps": {
+    "n": 57638,
+    "float_max_abs_diff": 3.6135315895080566e-07,
+    "schemes": {
+     "SQ8": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9912731184288143,
+         0.9904803867081884,
+         0.9920003697471433
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.9998612026787883,
+         0.9997261139488536,
+         0.9999296663250046
+        ],
+        "vectors_with_exceptions": 0.008588084249973975,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.0027353735093746025
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008726881571185676,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.0029862207513561656
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008726881571185676,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.003859216142128457
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008726881571185676,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.006357974556716056
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008726881571185676,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.015103832324161143
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.008726881571185676,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.040117440967764324
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 3e-07
+     },
+     "SQ4": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9993754120545474,
+         0.9991354767396164,
+         0.9995487870354159
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0026120734151080884
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002626350743722313
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0026788967347930186
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.002826956247036099
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.003337912922030605
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 0.0006245879454526528,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.004818643588720404
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     },
+     "PQ": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9999479510045456,
+         0.9998469668725994,
+         0.9999822984903345
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 5.204899545438773e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 3.6868038446857975e-05
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 5.204899545438773e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0004001266525556057
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 5.204899545438773e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.004123437084330939
+       },
+       "0.0001": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 5.204899545438773e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.041091597557167146
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     },
+     "binary": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9999132516742427,
+         0.9997969255778061,
+         0.9999629457494976
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007813855442589957
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007817063323386192
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007827816501266526
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007860076034907527
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.007968872893461489
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.9999333564163797,
+         1.0
+        ],
+        "vectors_with_exceptions": 8.674832575731288e-05,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.008276332454283632
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     }
+    }
+   }
+  },
+  "bge_m3": {
+   "mps_to_cpu": {
+    "n": 5000,
+    "float_max_abs_diff": 5.595386028289795e-06,
+    "schemes": {
+     "SQ8": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9104,
+         0.9021652048753097,
+         0.9180046653582541
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.9854,
+         0.9816831583610155,
+         0.9883715565789748
+        ],
+        "vectors_with_exceptions": 0.0768,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.000321484375
+       },
+       "3e-07": {
+        "accepted": [
+         0.9976,
+         0.9958094485627518,
+         0.9986265344494838
+        ],
+        "vectors_with_exceptions": 0.0876,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.000942578125
+       },
+       "1e-06": {
+        "accepted": [
+         0.9994,
+         0.9982372939377985,
+         0.999795925347391
+        ],
+        "vectors_with_exceptions": 0.0894,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.003120703125
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0896,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.0092505859375
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0896,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.031059765625
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0896,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.0929310546875
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 3e-06
+     },
+     "SQ4": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9944,
+         0.9919182789318504,
+         0.9961226173729107
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.9984,
+         0.9968457298246443,
+         0.9991890248644597
+        ],
+        "vectors_with_exceptions": 0.004,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 1.640625e-05
+       },
+       "3e-07": {
+        "accepted": [
+         0.9996,
+         0.9985426134854988,
+         0.9998902987189081
+        ],
+        "vectors_with_exceptions": 0.0052,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 5.4296875e-05
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0056,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0001921875
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0056,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0005587890625
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0056,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0018375
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0056,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.005496484375
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-06
+     },
+     "PQ": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 3.28125e-05
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.000315625
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0033734375
+       },
+       "0.0001": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.065728125
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 0.0
+     },
+     "binary": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9994,
+         0.9982372939377985,
+         0.999795925347391
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 2.9296875e-06
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 7.6171875e-06
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 2.578125e-05
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 7.83203125e-05
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0002703125
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.00081953125
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     }
+    }
+   },
+   "cpu_to_mps": {
+    "n": 5000,
+    "float_max_abs_diff": 5.595386028289795e-06,
+    "schemes": {
+     "SQ8": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9098,
+         0.9015418676461129,
+         0.9174289238297997
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.988,
+         0.984585258083006,
+         0.9906654648068068
+        ],
+        "vectors_with_exceptions": 0.0786,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.0003150390625
+       },
+       "3e-07": {
+        "accepted": [
+         0.999,
+         0.9976610469351589,
+         0.9995727865115965
+        ],
+        "vectors_with_exceptions": 0.0898,
+        "max_exceptions_in_a_vector": 2,
+        "ambiguous_entry_share": 0.00094453125
+       },
+       "1e-06": {
+        "accepted": [
+         0.9996,
+         0.9985426134854988,
+         0.9998902987189081
+        ],
+        "vectors_with_exceptions": 0.09,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.0031216796875
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0902,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.009255859375
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0902,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.031065625
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0902,
+        "max_exceptions_in_a_vector": 3,
+        "ambiguous_entry_share": 0.092929296875
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 3e-06
+     },
+     "SQ4": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9934,
+         0.9907459424094525,
+         0.9952964892992229
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         0.998,
+         0.9963221157065396,
+         0.99891325314413
+        ],
+        "vectors_with_exceptions": 0.0046,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 1.81640625e-05
+       },
+       "3e-07": {
+        "accepted": [
+         0.9996,
+         0.9985426134854988,
+         0.9998902987189081
+        ],
+        "vectors_with_exceptions": 0.0062,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 5.3125e-05
+       },
+       "1e-06": {
+        "accepted": [
+         0.9998,
+         0.9988679109066734,
+         0.9999646942169504
+        ],
+        "vectors_with_exceptions": 0.0064,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0001931640625
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0066,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0005599609375
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0066,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0018384765625
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0066,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.005496484375
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 3e-06
+     },
+     "PQ": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 3.125e-05
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0003046875
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.003415625
+       },
+       "0.0001": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0656390625
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 0.0
+     },
+     "binary": {
+      "by_eps": {
+       "0": {
+        "accepted": [
+         0.9994,
+         0.9982372939377985,
+         0.999795925347391
+        ],
+        "vectors_with_exceptions": 0.0,
+        "max_exceptions_in_a_vector": 0,
+        "ambiguous_entry_share": 0.0
+       },
+       "1e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 3.515625e-06
+       },
+       "3e-07": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 6.640625e-06
+       },
+       "1e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 2.421875e-05
+       },
+       "3e-06": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 7.83203125e-05
+       },
+       "1e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0002705078125
+       },
+       "3e-05": {
+        "accepted": [
+         1.0,
+         0.999232298042841,
+         0.9999999999999998
+        ],
+        "vectors_with_exceptions": 0.0006,
+        "max_exceptions_in_a_vector": 1,
+        "ambiguous_entry_share": 0.0008193359375
+       }
+      },
+      "smallest_tested_eps_with_all_accepted": 1e-07
+     }
+    }
+   }
+  }
+ }
+}

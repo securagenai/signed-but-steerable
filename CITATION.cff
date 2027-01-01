@@ -13,8 +13,8 @@ authors:
 license:
   - MIT
   - CC-BY-SA-4.0
-version: 1.0.3
-date-released: 2026-11-07
+version: 1.0.4
+date-released: 2027-01-01
 doi: 10.5281/zenodo.23945569
 repository-code: "https://github.com/securagenai/signed-but-steerable"
 identifiers:
